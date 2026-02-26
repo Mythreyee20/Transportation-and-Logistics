@@ -298,3 +298,8 @@ GitHub: https://github.com/Kush-012
 LinkedIn: https://www.linkedin.com/in/kushm1
 
 Email: kushmehta124@gmail.com
+
+---
+
+## Open Source Contribution
+Explored this project as part of Open Source Connect Global 2026.
